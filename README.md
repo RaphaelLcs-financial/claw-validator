@@ -1,4 +1,4 @@
-# @claw-dev/validator
+# @raphaellcs/validator
 [![npm](https://img.shields.io/npm/v/@raphaellcs/validator)](https://www.npmjs.com/package/@raphaellcs/validator)
 [![downloads](https://img.shields.io/npm/dm/@raphaellcs/validator)](https://www.npmjs.com/package/@raphaellcs/validator)
 [![license](https://img.shields.io/npm/l/@raphaellcs/validator)](https://www.npmjs.com/package/@raphaellcs/validator)
