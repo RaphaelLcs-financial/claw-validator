@@ -1,5 +1,5 @@
 {
-  "name": "@claw-dev/validator",
+  "name": "@raphaellcs/validator",
   "version": "1.0.0",
   "description": "OpenClaw 技能验证器 - 检查 SKILL.md 格式和结构",
   "main": "src/index.js",
