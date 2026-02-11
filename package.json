@@ -1,0 +1,28 @@
+{
+  "name": "@claw-dev/validator",
+  "version": "1.0.0",
+  "description": "OpenClaw 技能验证器 - 检查 SKILL.md 格式和结构",
+  "main": "src/index.js",
+  "bin": {
+    "claw-validate": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node src/index.js"
+  },
+  "keywords": [
+    "openclaw",
+    "claw",
+    "skill",
+    "validator",
+    "linter"
+  ],
+  "author": "梦心",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
